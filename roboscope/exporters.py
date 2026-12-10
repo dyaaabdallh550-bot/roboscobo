@@ -224,6 +224,7 @@ class FaceSkinExporter:
         self._gaze_stability.append(face_res.gaze_stability)
 
     def close(self) -> None:
+        self.npz_path.parent.mkdir(parents=True, exist_ok=True)
         np.savez_compressed(
             self.npz_path,
             frame_indices=np.asarray(self._frame_indices, dtype=np.int64),
@@ -476,6 +477,7 @@ class FaceSkinExporter:
         self._gaze_stability.append(face_res.gaze_stability)
 
     def close(self) -> None:
+        self.npz_path.parent.mkdir(parents=True, exist_ok=True)
         np.savez_compressed(
             self.npz_path,
             frame_indices=np.asarray(self._frame_indices, dtype=np.int64),
