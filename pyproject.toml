@@ -1,0 +1,22 @@
+[project]
+name = "roboscope"
+version = "0.1.0"
+description = "RoboScope Camera Health Analysis Pipeline - Feature #1: Face Detection & Tracking"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "mediapipe>=1.0.0,<2",
+    "numpy>=2.0,<3",
+    "opencv-contrib-python>=5.0,<6",
+]
+
+[project.scripts]
+roboscope-track = "main:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

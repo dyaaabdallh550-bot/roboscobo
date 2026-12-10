@@ -1,0 +1,8 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+mediapipe>=1.0.0,<2
+numpy>=2.0,<3
+opencv-contrib-python-headless>=5.0,<6
+scipy>=1.11.0
+
