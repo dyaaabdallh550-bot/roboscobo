@@ -31,3 +31,6 @@ Outputs written to `outputs/` (or `--output-dir`):
 2. `landmarks.npz` — Compressed NumPy archive containing `frame_indices`, `timestamps_ms`, `face_detected`, `bounding_boxes`, and `(N_frames, 478, 5)` float32 array (`norm_x, norm_y, norm_z, pixel_x, pixel_y`, with `NaN` for missing-face frames).
 3. `tracking_summary.csv` — Per-frame detection status, bounding box, landmark count, and timing metrics.
 
+
+# roboscobo
+measure Heart Rate project
